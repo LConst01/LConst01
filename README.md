@@ -8,7 +8,7 @@ I'm a Systems Development Technician (SENAI Resende, Brazil) looking for my firs
 During the course I worked with PHP, Laravel and MySQL. My study focus now is JavaScript, React and Node.js, building projects of my own.
 
 <div align="center">
-  <img src="./divider.svg" alt="" width="70%"/>
+  <img src="./divider.svg" alt="" width="80%"/>
 </div>
 
 🛠️ Course foundation (SENAI)
