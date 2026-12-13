@@ -1,36 +1,41 @@
-<h1><img src="https://slackmojis.com/emojis/47633-jojo/download" width="30"/> Hello, Word ! </h1>
-========================================================================================
-
-My name is Lucca Constantino. I'm Systems Development student. 
-
-
-### Languages & Tools 🛠  
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
+<div align="center">
+  <img src="./banner.svg" alt="Lucca Constantino, Systems Development Technician" width="100%"/>
 </div>
 
+## こんにちは! 👋 Hi, I'm Lucca
 
-### Analytics ⚙️
+I'm a Systems Development Technician (SENAI Resende, Brazil) looking for my first opportunity in the field.
+During the course I worked with PHP, Laravel and MySQL. My study focus now is JavaScript, React and Node.js, building projects of my own.
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LConst01&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=tokyonight&locale=en&hide_border=false" height="150" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=LConst01&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=tokyonight&hide_border=false" height="100" alt="languages graph"  />
+  <img src="./divider.svg" alt="" width="70%"/>
 </div>
 
-###
+## 🛠️ Course foundation (SENAI)
 
-### Let's connect? 🤝 
- 
-<a href=""><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-<a href=""><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href=""><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<a href=""><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<img src="https://skillicons.dev/icons?i=html,css,py,mysql,php,laravel,git,github,vscode" alt="HTML, CSS, Python, MySQL, PHP, Laravel, Git, GitHub and VS Code"/>
 
-<p align="center"><img src="https://emojis.slackmojis.com/emojis/images/1450319445/46/question.gif?1450319445"/></p>  <h3 align="center">Questions or suggestions? Get in touch with me!</h3></p>
+## 🌱 Next study focus
+
+<img src="https://skillicons.dev/icons?i=js,react,nodejs,ts" alt="JavaScript, React, Node.js and TypeScript"/>
+
+## 📂 Projects
+
+### Elevare+ — product lifecycle management
+
+Final project of the technical course, built by a team of 5. A web prototype with product registration and stock movements, an indicators dashboard, employee and permission management, finance and reports. I worked on the development side together with one teammate, with the help of AI tools. The demo uses fictional data.
+
+Tech: React, Vite, JavaScript, HTML and CSS.
+
+[View demo](https://elevare-mais-livid.vercel.app/login) · [View code](https://github.com/LConst01/ElevareMais)
+
+> New projects in progress. I'll publish them here as they're finished.
+
+## 📫 Let's talk
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/YOUR-PROFILE/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cunhalucca26@gmail.com)
+
+<div align="center">
+  <sub>頑張ります! I'll do my best.</sub>
+</div>
