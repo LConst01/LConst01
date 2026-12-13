@@ -33,7 +33,7 @@ Tech: React, Vite, JavaScript, HTML and CSS.
 
 ## 📫 Let's talk
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/YOUR-PROFILE/)
+[![LinkedIn](https://www.linkedin.com/in/lucca-constantino-3b989b371/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cunhalucca26@gmail.com)
 
 <div align="center">
