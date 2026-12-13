@@ -19,6 +19,14 @@ During the course I worked with PHP, Laravel and MySQL. My study focus now is Ja
 
 <img src="https://skillicons.dev/icons?i=js,react,nodejs,ts" alt="JavaScript, React, Node.js and TypeScript"/>
 
+## ⚡ Stand data (just for fun)
+
+<div align="center">
+  <img src="./stand.svg" alt="JoJo-inspired stand stats card: Console.log Rhapsody" width="100%"/>
+</div>
+
+<sub>Self-rated, and meant to be taken with a smile.</sub>
+
 ## 📂 Projects
 
 ### Elevare+ — product lifecycle management
@@ -33,9 +41,9 @@ Tech: React, Vite, JavaScript, HTML and CSS.
 
 ## 📫 Let's talk
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/lucca-constantino-3b989b371/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/YOUR-PROFILE/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cunhalucca26@gmail.com)
 
 <div align="center">
-  <sub>頑張ります! I'll do my best.</sub>
+  <sub>頑張ります! I'll do my best. To be continued…</sub>
 </div>
